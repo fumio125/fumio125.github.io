@@ -36,6 +36,8 @@ abstract: "We present a method to jointly recover the appearance and internal st
 summary: We propose GaussianPlant, structure-aligned Gaussian splatting for 3D reconstruction of plants.
 
 tags:
+  - Eurographics 2027
+  - Eurographics
   - Computer Graphics Forum
   - Computer vision
   - Computer graphics
