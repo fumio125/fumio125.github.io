@@ -55,7 +55,7 @@ url_pdf: 'https://openaccess.thecvf.com/content/WACV2027/html/Chan_PartAlign_Mot
 url_code: ''
 url_dataset: ''
 url_poster: ''
-url_project: ''
+url_project: 'https://moegi161.github.io/partalign-project/'
 url_slides: ''
 url_source: ''
 url_video: ''
