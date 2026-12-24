@@ -30,7 +30,7 @@ publication_types: ['article-journal']
 publication: "*Computer Graphics Forum* (Proc. Eurographics 2027)"
 publication_short: 
 
-abstract: ""
+abstract: "We present a method to jointly recover the appearance and internal structure of botanical plants from multi-view images using 3D Gaussian Splatting (3DGS). While 3DGS robustly reconstructs scene appearance for novel-view synthesis, it lacks the structural representations underlying the appearance (e.g., plant branching patterns), limiting its applicability to tasks such as plant phenotyping. To achieve both high-fidelity appearance and structural reconstruction, we introduce GaussianPlant, a hierarchical 3DGS representation, which disentangles structure and appearance. Specifically, we use structure primitives (StPs) to explicitly represent branch and leaf geometry, and appearance primitives (ApPs) to represent plant appearance using 3D Gaussians. StPs represent a simplified plant structure, i.e., modeling branches as cylinders and leaves as disks. To accurately distinguish the branches and leaves, StP's attributes (i.e., branches or leaves) are optimized in a self-organized manner. ApPs are bound to each StP to represent the appearance of branches or leaves as in conventional 3DGS. StPs and ApPs are jointly optimized using a re-rendering loss on the input multi-view images, as well as the gradient flow from ApP to StP using the binding correspondence information. We conduct experiments to quantitatively evaluate reconstruction accuracy for both appearance and structure, and real-world experiments to qualitatively validate practical performance. Experiments show that GaussianPlant achieves high-fidelity appearance reconstruction via ApPs and accurate structural reconstruction via StPs, enabling extraction of branch structure and leaf instances."
 
 # Summary. An optional shortened abstract.
 summary: We propose GaussianPlant, structure-aligned Gaussian splatting for 3D reconstruction of plants.
@@ -42,7 +42,7 @@ tags:
   - Plant phenotyping
 
 # Display this page in the Featured widget?
-featured: false
+featured: true
 
 # Custom links (uncomment lines below)
 # links:
@@ -60,10 +60,10 @@ url_video: ''
 
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder.
-# image:
-#   caption: ''
-#   focal_point: ''
-#   preview_only: false
+image:
+  caption: '[**Yang+, Eurographics2027**]()'
+  focal_point: ''
+  preview_only: false
 
 # Associated Projects (optional).
 #   Associate this publication with one or more of your projects.

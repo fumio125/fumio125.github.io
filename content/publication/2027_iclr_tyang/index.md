@@ -34,7 +34,7 @@ publication_types: ['paper-conference']
 publication: In *International Conference on Learning Representations (ICLR 2027)*
 publication_short: In *ICLR 2027*
 
-abstract: ""
+abstract: "Neural Radiance Fields (NeRFs) achieve photorealistic novel view synthesis, but assume that the scene is consistently observed across all views. In real-world captures, transient objects and the shadows they cast violate this assumption and lead to floaters and ghosting artifacts. Existing methods often identify distractors using semantic priors or heuristic rules, making the separation sensitive to segmentation quality or hand-designed assignment criteria. Instead, we find that cross-view consistency itself provides a strong cue for separating distractors, and our representation is designed to turn this cue into an effective inductive bias. We therefore propose S2D-NeRF, which models the static scene with a shared 3D field and distractors with per-image 2D fields directly defined in pixel coordinates. This asymmetric representation drives their separation during joint optimization from the first iteration. Experiments on the NeRF On-the-go, RobustNeRF, and Photo Tourism datasets show competitive or superior rendering quality without semantic priors or heuristic rules. Our code will be publicly available."
 
 
 # Summary. An optional shortened abstract.
@@ -47,7 +47,7 @@ tags:
   - Novel view synthesis
 
 # Display this page in the Featured widget?
-featured: false
+featured: true
 
 # Custom links (uncomment lines below)
 # links:
@@ -65,10 +65,10 @@ url_video: ''
 
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder.
-# image:
-#   caption: ''
-#   focal_point: ''
-#   preview_only: false
+image:
+  caption: '[**Yang+, ICLR2027**]()'
+  focal_point: ''
+  preview_only: false
 
 # Associated Projects (optional).
 #   Associate this publication with one or more of your projects.
