@@ -1,5 +1,6 @@
 ---
 title: 'Predicting future cognitive decline from long-term observations of dual-task performance data'
+draft: true  # Journal版（JBHI）に統一したため非表示
 
 # Authors
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here

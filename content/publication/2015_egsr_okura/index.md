@@ -1,5 +1,6 @@
 ---
 title: 'Unifying color and texture transfer for predictive appearance manipulation'
+draft: true  # Journal版（CGF）に統一したため非表示
 
 # Authors
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here
