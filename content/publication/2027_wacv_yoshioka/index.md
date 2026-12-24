@@ -32,7 +32,7 @@ publication_types: ['paper-conference']
 publication: In *IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2027)*
 publication_short: In *WACV 2027*
 
-abstract: ""
+abstract: "Overfitting-based image representations represent a single image as optimized parameters, enabling compact storage and fast rendering. Recent 2D Gaussian-based representations efficiently model smooth regions but tend to blur high-frequency structures such as object boundaries, text, and thin lines, especially at low representation rates. Triangle primitives can represent sharp boundaries more directly, whereas hard triangle edges often introduce polygonal artifacts in smooth regions. We propose Soft Triangle Splatting, a compact 2D image representation based on triangle primitives with learnable soft boundaries. By parameterizing each boundary width relative to the triangle inradius, the proposed primitive preserves sharp transitions near high-frequency structures while enabling smooth reconstruction in low-frequency regions. We evaluate representation efficiency on the Kodak, Image-GS 2K, and DIV2K datasets. Our method achieves better rate-distortion performance than Gaussian-based and implicit neural representations and the Vanilla Triangle baseline while retaining real-time rendering speed. Code is available at: https://github.com/Yoshi-Anpan/Soft-Triangle-Splatting"
 
 
 # Summary. An optional shortened abstract.
@@ -52,8 +52,8 @@ featured: false
 # - name: Custom Link
 #   url: http://example.org
 
-url_pdf: ''
-url_code: ''
+url_pdf: 'https://openaccess.thecvf.com/content/WACV2027/html/Yoshioka_Soft_Triangle_Splatting_for_2D_Image_Representation_WACV_2027_paper.html'
+url_code: 'https://github.com/Yoshi-Anpan/Soft-Triangle-Splatting'
 url_dataset: ''
 url_poster: ''
 url_project: ''

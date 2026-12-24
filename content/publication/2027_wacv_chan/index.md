@@ -31,7 +31,7 @@ publication_types: ['paper-conference']
 publication: In *IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2027)*
 publication_short: In *WACV 2027*
 
-abstract: ""
+abstract: "Facial part transfer in videos aims to replace specific components, such as the eyes, eyebrows, nose, or mouth, while preserving the target identity, motion, expression, and non-edited regions. Unlike full-face swapping or image-based part transfer, this task requires the transferred appearance to follow non-rigid facial dynamics, integrate naturally with the surrounding face, and remain temporally coherent. We propose PartAlign, a training-free, reference-guided framework for video facial part transfer built on Diffusion Autoencoders (DiffAE). PartAlign performs semantic feature blending in the DiffAE encoder and uses landmark-guided thin-plate spline (TPS) alignment to adapt reference features to the target motion. To recover fine-grained reference details not captured by semantic features alone, we construct a reference-conditioned proxy and spatially blend its stochastic residual into the edited region, followed by final-step per-frame residual refinement. To maintain coherence over time, we further incorporate regional flow-guided temporal attention across frames. We also introduce a benchmark and evaluation protocol for video facial part transfer. Experiments show that PartAlign achieves a strong balance of reference fidelity, target-motion preservation, locality, and video quality, producing visually coherent facial-part edits across diverse video conditions."
 
 
 # Summary. An optional shortened abstract.
@@ -51,7 +51,7 @@ featured: false
 # - name: Custom Link
 #   url: http://example.org
 
-url_pdf: ''
+url_pdf: 'https://openaccess.thecvf.com/content/WACV2027/html/Chan_PartAlign_Motion-Consistent_Facial_Part_Transfer_in_Videos_via_Alignment-Aware_Diffusion_WACV_2027_paper.html'
 url_code: ''
 url_dataset: ''
 url_poster: ''
