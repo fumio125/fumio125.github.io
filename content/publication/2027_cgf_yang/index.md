@@ -1,5 +1,6 @@
 ---
 title: 'GaussianPlant: Structure-aligned Gaussian splatting for 3D reconstruction of plants'
+draft: true  # 正式採録が確定するまで非表示
 
 # Authors
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here
